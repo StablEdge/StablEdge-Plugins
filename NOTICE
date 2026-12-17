@@ -1,0 +1,20 @@
+StablEdge Plugins
+Copyright 2026 Hangzhou Wainao Zhineng Technology Co., Ltd (杭州外脑知能科技有限公司)
+
+This repository is licensed under the Apache License, Version 2.0. See LICENSE.
+
+The same files are also part of the StablEdge Me source repository
+(https://github.com/StablEdge/StablEdge), where they are licensed under
+FSL-1.1-ALv2. The copies in this repository are licensed under Apache-2.0.
+
+"StablEdge", "StablEdge Me", "稳定岛" and the StablEdge logos are trademarks of
+the licensor and are not licensed under Apache-2.0. You may describe a plugin
+as "for StablEdge" or "works with StablEdge", but do not present it as an
+official StablEdge plugin unless it is one.
+
+Third-party files
+-----------------
+
+plugins/obsidian-notes/payload/ui/marked.min.js
+  marked v15.0.12, https://github.com/markedjs/marked
+  Copyright (c) 2011-2025, Christopher Jeffrey. MIT License.
