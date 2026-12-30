@@ -1,7 +1,7 @@
 # StablEdge প্লাগইনের উদাহরণ
 
 <p align="center">
-<a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <b>বাংলা</b> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
+<a href="../README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <b>বাংলা</b> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
 </p>
 
 [StablEdge](https://github.com/StablEdge/StablEdge) প্লাগইনের পাবলিক উদাহরণ ও শুরু করার টেমপ্লেট, সঙ্গে StablEdge-এ প্লাগইন লেখার জন্য ব্যবহৃত Skill (plugin-creator)। এগুলো বদলে নিতে পারেন, বা নিজের প্লাগইন বানানোর ভিত্তি হিসেবে ব্যবহার করতে পারেন। লাইসেন্স: Apache-2.0।
@@ -49,7 +49,7 @@
 
 ## লাইসেন্স
 
-[Apache-2.0](LICENSE)। StablEdge মূল রিপোজিটরিতে এই ফাইলগুলো FSL-1.1-ALv2 লাইসেন্সে দেওয়া, আর এই রিপোজিটরির কপিগুলো Apache-2.0 লাইসেন্সে। থার্ড-পার্টি ফাইলগুলো নিজ নিজ লাইসেন্স মেনে চলে; তালিকা [NOTICE](NOTICE)-এ আছে।
+[Apache-2.0](../LICENSE)। StablEdge মূল রিপোজিটরিতে এই ফাইলগুলো FSL-1.1-ALv2 লাইসেন্সে দেওয়া, আর এই রিপোজিটরির কপিগুলো Apache-2.0 লাইসেন্সে। থার্ড-পার্টি ফাইলগুলো নিজ নিজ লাইসেন্স মেনে চলে; তালিকা [NOTICE](../NOTICE)-এ আছে।
 
 "StablEdge", "StablEdge Me", "稳定岛" এবং StablEdge লোগো ট্রেডমার্ক, এবং Apache-2.0 লাইসেন্সের আওতায় পড়ে না। আপনার প্লাগইনে "StablEdge-এর জন্য" লিখতে পারেন, তবে সেটিকে অফিশিয়াল প্লাগইন হিসেবে উপস্থাপন করবেন না।
 

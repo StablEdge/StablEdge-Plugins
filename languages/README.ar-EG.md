@@ -1,7 +1,7 @@
 # أمثلة إضافات StablEdge
 
 <p align="center">
-<a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <b>العربية</b> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
+<a href="../README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <b>العربية</b> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
 </p>
 
 أمثلة عامة وقوالب بداية لإضافات [StablEdge](https://github.com/StablEdge/StablEdge)، ومعها الـ Skill التي يستخدمها StablEdge لكتابة الإضافات (plugin-creator). يمكنك تعديلها أو اتخاذها أساسًا لإضافاتك الخاصة. الترخيص: Apache-2.0.
@@ -49,7 +49,7 @@
 
 ## الترخيص
 
-[Apache-2.0](LICENSE). هذه الملفات مرخّصة في مستودع StablEdge الرئيسي بموجب FSL-1.1-ALv2، أما النسخ الموجودة في هذا المستودع فمرخّصة بموجب Apache-2.0. تخضع ملفات الأطراف الثالثة لتراخيصها الخاصة، والقائمة في [NOTICE](NOTICE).
+[Apache-2.0](../LICENSE). هذه الملفات مرخّصة في مستودع StablEdge الرئيسي بموجب FSL-1.1-ALv2، أما النسخ الموجودة في هذا المستودع فمرخّصة بموجب Apache-2.0. تخضع ملفات الأطراف الثالثة لتراخيصها الخاصة، والقائمة في [NOTICE](../NOTICE).
 
 «StablEdge» و«StablEdge Me» و«稳定岛» وشعار StablEdge علامات تجارية، ولا يشملها ترخيص Apache-2.0. يمكنك أن تكتب أن إضافتك «لـ StablEdge»، لكن لا تقدّمها على أنها إضافة رسمية.
 

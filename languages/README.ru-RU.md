@@ -1,7 +1,7 @@
 # Примеры плагинов StablEdge
 
 <p align="center">
-<a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <b>Русский</b> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
+<a href="../README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <b>Русский</b> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
 </p>
 
 Открытые примеры и стартовые шаблоны плагинов для [StablEdge](https://github.com/StablEdge/StablEdge), а также Skill, с помощью которого в StablEdge пишут плагины (plugin-creator). Их можно дорабатывать или брать за основу для своих плагинов. Лицензия — Apache-2.0.
@@ -49,7 +49,7 @@
 
 ## Лицензия
 
-[Apache-2.0](LICENSE). В основном репозитории StablEdge эти файлы распространяются по лицензии FSL-1.1-ALv2, а копии в этом репозитории — по лицензии Apache-2.0. Сторонние файлы распространяются по своим лицензиям; список — в [NOTICE](NOTICE).
+[Apache-2.0](../LICENSE). В основном репозитории StablEdge эти файлы распространяются по лицензии FSL-1.1-ALv2, а копии в этом репозитории — по лицензии Apache-2.0. Сторонние файлы распространяются по своим лицензиям; список — в [NOTICE](../NOTICE).
 
 «StablEdge», «StablEdge Me», «稳定岛» и логотип StablEdge являются товарными знаками и не подпадают под лицензию Apache-2.0. Вы можете написать, что ваш плагин «для StablEdge», но не выдавайте его за официальный.
 

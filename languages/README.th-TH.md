@@ -1,7 +1,7 @@
 # ตัวอย่างปลั๊กอิน StablEdge
 
 <p align="center">
-<a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <b>ไทย</b> · <a href="README.ms-MY.md">Bahasa Melayu</a>
+<a href="../README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <b>ไทย</b> · <a href="README.ms-MY.md">Bahasa Melayu</a>
 </p>
 
 ตัวอย่างสาธารณะและเทมเพลตเริ่มต้นของปลั๊กอิน [StablEdge](https://github.com/StablEdge/StablEdge) พร้อม Skill ที่ StablEdge ใช้เขียนปลั๊กอิน (plugin-creator) จะนำไปแก้ไข หรือใช้เป็นฐานสร้างปลั๊กอินของตัวเองก็ได้ สัญญาอนุญาตคือ Apache-2.0
@@ -49,7 +49,7 @@
 
 ## สัญญาอนุญาต
 
-[Apache-2.0](LICENSE) ไฟล์เหล่านี้ในรีโพหลักของ StablEdge ใช้สัญญาอนุญาต FSL-1.1-ALv2 ส่วนสำเนาในรีโพนี้ใช้ Apache-2.0 ไฟล์ของบุคคลที่สามใช้สัญญาอนุญาตของตัวเอง ดูรายการได้ที่ [NOTICE](NOTICE)
+[Apache-2.0](../LICENSE) ไฟล์เหล่านี้ในรีโพหลักของ StablEdge ใช้สัญญาอนุญาต FSL-1.1-ALv2 ส่วนสำเนาในรีโพนี้ใช้ Apache-2.0 ไฟล์ของบุคคลที่สามใช้สัญญาอนุญาตของตัวเอง ดูรายการได้ที่ [NOTICE](../NOTICE)
 
 "StablEdge", "StablEdge Me", "稳定岛" และโลโก้ StablEdge เป็นเครื่องหมายการค้า และไม่อยู่ในขอบเขตของสัญญาอนุญาต Apache-2.0 ปลั๊กอินของคุณเขียนว่า "สำหรับ StablEdge" ได้ แต่อย่าทำให้ดูเหมือนเป็นปลั๊กอินทางการ
 

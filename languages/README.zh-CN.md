@@ -1,7 +1,7 @@
 # StablEdge 插件案例
 
 <p align="center">
-<a href="README.md">English</a> · <b>简体中文</b> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
+<a href="../README.md">English</a> · <b>简体中文</b> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
 </p>
 
 [StablEdge](https://github.com/StablEdge/StablEdge) 插件的公开案例和起步模板，外加 StablEdge 里写插件用的那份 Skill（plugin-creator）。照着改、拿去做自己的插件都行，许可证是 Apache-2.0。
@@ -49,7 +49,7 @@
 
 ## 许可证
 
-[Apache-2.0](LICENSE)。这些文件在 StablEdge 主仓库里按 FSL-1.1-ALv2 授权，本仓库里的这份按 Apache-2.0 授权。第三方文件按各自的许可证授权，清单见 [NOTICE](NOTICE)。
+[Apache-2.0](../LICENSE)。这些文件在 StablEdge 主仓库里按 FSL-1.1-ALv2 授权，本仓库里的这份按 Apache-2.0 授权。第三方文件按各自的许可证授权，清单见 [NOTICE](../NOTICE)。
 
 「StablEdge」「StablEdge Me」「稳定岛」和 StablEdge 标志是商标，不在 Apache-2.0 授权范围内。你的插件可以写「适用于 StablEdge」，但不要说成官方插件。
 

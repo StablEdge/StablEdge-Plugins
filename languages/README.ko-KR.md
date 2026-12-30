@@ -1,7 +1,7 @@
 # StablEdge 플러그인 예제
 
 <p align="center">
-<a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <b>한국어</b> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
+<a href="../README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <b>한국어</b> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
 </p>
 
 [StablEdge](https://github.com/StablEdge/StablEdge) 플러그인의 공개 예제와 시작 템플릿, 그리고 StablEdge에서 플러그인을 작성할 때 쓰는 Skill(plugin-creator)이 들어 있습니다. 고쳐서 쓰거나 자신의 플러그인을 만드는 바탕으로 써도 됩니다. 라이선스는 Apache-2.0입니다.
@@ -49,7 +49,7 @@
 
 ## 라이선스
 
-[Apache-2.0](LICENSE). 이 파일들은 StablEdge 메인 저장소에서는 FSL-1.1-ALv2로 라이선스되며, 이 저장소에 있는 사본은 Apache-2.0으로 라이선스됩니다. 서드파티 파일은 각자의 라이선스를 따르며, 목록은 [NOTICE](NOTICE)를 참고하세요.
+[Apache-2.0](../LICENSE). 이 파일들은 StablEdge 메인 저장소에서는 FSL-1.1-ALv2로 라이선스되며, 이 저장소에 있는 사본은 Apache-2.0으로 라이선스됩니다. 서드파티 파일은 각자의 라이선스를 따르며, 목록은 [NOTICE](../NOTICE)를 참고하세요.
 
 "StablEdge", "StablEdge Me", "稳定岛" 및 StablEdge 로고는 상표이며 Apache-2.0 라이선스 범위에 포함되지 않습니다. 플러그인에 "StablEdge용"이라고 쓸 수는 있지만, 공식 플러그인처럼 소개하지는 마세요.
 

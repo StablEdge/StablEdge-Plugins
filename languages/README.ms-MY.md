@@ -1,7 +1,7 @@
 # Contoh Pemalam StablEdge
 
 <p align="center">
-<a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <b>Bahasa Melayu</b>
+<a href="../README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <b>Bahasa Melayu</b>
 </p>
 
 Contoh awam dan templat permulaan untuk pemalam [StablEdge](https://github.com/StablEdge/StablEdge), serta Skill yang digunakan StablEdge untuk menulis pemalam (plugin-creator). Anda boleh mengubahnya atau menggunakannya sebagai asas untuk pemalam anda sendiri. Lesen: Apache-2.0.
@@ -49,7 +49,7 @@ Kandungan repositori ini diambil daripada kod sumber StablEdge Me 0.4.6 dan dike
 
 ## Lesen
 
-[Apache-2.0](LICENSE). Dalam repositori utama StablEdge, fail ini dilesenkan di bawah FSL-1.1-ALv2; salinan dalam repositori ini dilesenkan di bawah Apache-2.0. Fail pihak ketiga tertakluk pada lesen masing-masing; senarainya ada dalam [NOTICE](NOTICE).
+[Apache-2.0](../LICENSE). Dalam repositori utama StablEdge, fail ini dilesenkan di bawah FSL-1.1-ALv2; salinan dalam repositori ini dilesenkan di bawah Apache-2.0. Fail pihak ketiga tertakluk pada lesen masing-masing; senarainya ada dalam [NOTICE](../NOTICE).
 
 "StablEdge", "StablEdge Me", "稳定岛" dan logo StablEdge ialah tanda dagangan dan tidak termasuk dalam lesen Apache-2.0. Anda boleh menyatakan pemalam anda "untuk StablEdge", tetapi jangan nyatakannya sebagai pemalam rasmi.
 

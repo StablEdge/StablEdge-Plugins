@@ -1,7 +1,7 @@
 # Ejemplos de plugins de StablEdge
 
 <p align="center">
-<a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <b>Español</b> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
+<a href="../README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文（台灣）</a> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <b>Español</b> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
 </p>
 
 Ejemplos públicos y plantillas de inicio para plugins de [StablEdge](https://github.com/StablEdge/StablEdge), además de la Skill que se usa en StablEdge para escribir plugins (plugin-creator). Puedes modificarlos o usarlos como base para tus propios plugins. Licencia: Apache-2.0.
@@ -49,7 +49,7 @@ El contenido de este repositorio procede del código fuente de StablEdge Me 0.4.
 
 ## Licencia
 
-[Apache-2.0](LICENSE). En el repositorio principal de StablEdge estos archivos tienen licencia FSL-1.1-ALv2; las copias de este repositorio tienen licencia Apache-2.0. Los archivos de terceros mantienen sus propias licencias; la lista está en [NOTICE](NOTICE).
+[Apache-2.0](../LICENSE). En el repositorio principal de StablEdge estos archivos tienen licencia FSL-1.1-ALv2; las copias de este repositorio tienen licencia Apache-2.0. Los archivos de terceros mantienen sus propias licencias; la lista está en [NOTICE](../NOTICE).
 
 "StablEdge", "StablEdge Me", "稳定岛" y el logotipo de StablEdge son marcas registradas y no están cubiertos por la licencia Apache-2.0. Puedes indicar que tu plugin es "para StablEdge", pero no lo presentes como un plugin oficial.
 

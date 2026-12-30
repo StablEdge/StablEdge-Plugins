@@ -1,7 +1,7 @@
 # StablEdge 外掛範例
 
 <p align="center">
-<a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <b>繁體中文（台灣）</b> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
+<a href="../README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <b>繁體中文（台灣）</b> · <a href="README.zh-HK.md">繁體中文（香港）</a> · <a href="README.ja-JP.md">日本語</a> · <a href="README.ko-KR.md">한국어</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.fr-FR.md">Français</a> · <a href="README.es-ES.md">Español</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.ar-EG.md">العربية</a> · <a href="README.bn-BD.md">বাংলা</a> · <a href="README.th-TH.md">ไทย</a> · <a href="README.ms-MY.md">Bahasa Melayu</a>
 </p>
 
 [StablEdge](https://github.com/StablEdge/StablEdge) 外掛的公開範例和入門範本，另附 StablEdge 中用來撰寫外掛的那份 Skill（plugin-creator）。可以照著修改，也可以拿來做自己的外掛，授權條款為 Apache-2.0。
@@ -49,7 +49,7 @@
 
 ## 授權條款
 
-[Apache-2.0](LICENSE)。這些檔案在 StablEdge 主儲存庫中以 FSL-1.1-ALv2 授權，本儲存庫中的這份以 Apache-2.0 授權。第三方檔案依各自的授權條款授權，清單見 [NOTICE](NOTICE)。
+[Apache-2.0](../LICENSE)。這些檔案在 StablEdge 主儲存庫中以 FSL-1.1-ALv2 授權，本儲存庫中的這份以 Apache-2.0 授權。第三方檔案依各自的授權條款授權，清單見 [NOTICE](../NOTICE)。
 
 「StablEdge」「StablEdge Me」「稳定岛」和 StablEdge 標誌是商標，不在 Apache-2.0 授權範圍內。你的外掛可以寫「適用於 StablEdge」，但不要說成官方外掛。
 
